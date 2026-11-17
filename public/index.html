@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRUD Data Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <p class="eyebrow">PRAKTIKUM PEMROGRAMAN WEB</p>
+      <h1>Data Mahasiswa</h1>
+      <p class="subtitle">Aplikasi Full-Stack JavaScript CRUD</p>
+    </header>
+
+    <section class="panel">
+      <h2 id="formTitle">Tambah Mahasiswa</h2>
+      <form id="formMahasiswa">
+        <input type="hidden" id="mahasiswaId">
+        <div class="form-grid">
+          <label>NIM
+            <input type="text" id="nim" placeholder="Masukkan NIM" required>
+          </label>
+          <label>Nama
+            <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+          </label>
+          <label>Jurusan
+            <input type="text" id="jurusan" placeholder="Masukkan jurusan" required>
+          </label>
+          <label>Email
+            <input type="email" id="email" placeholder="nama@email.com" required>
+          </label>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="button primary" id="submitButton">Simpan Data</button>
+          <button type="button" class="button secondary hidden" id="cancelEdit">Batal Edit</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="table-heading">
+        <div>
+          <h2>Daftar Mahasiswa</h2>
+          <p class="total" id="totalMahasiswa">Total Mahasiswa Terdaftar: 0 Orang</p>
+        </div>
+        <label class="search-label">
+          <span>Cari mahasiswa</span>
+          <input type="search" id="searchInput" placeholder="Cari NIM, nama, jurusan, atau email...">
+        </label>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>No.</th>
+              <th>NIM</th>
+              <th>Nama</th>
+              <th>Jurusan</th>
+              <th>Email</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="tabelMahasiswa">
+            <tr><td colspan="6" class="empty">Memuat data mahasiswa...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="statusMessage" class="status" role="status"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

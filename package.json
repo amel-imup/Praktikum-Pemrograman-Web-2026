@@ -1,0 +1,16 @@
+{
+  "name": "crud-kampus",
+  "version": "1.0.0",
+  "description": "Aplikasi CRUD Mahasiswa Full-Stack JavaScript",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["javascript", "crud", "mahasiswa"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  }
+}
